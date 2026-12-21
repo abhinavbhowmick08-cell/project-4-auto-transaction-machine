@@ -1,0 +1,40 @@
+#include <stdio.h>
+int main() {
+printf("\n-------------WELCOME TO SBI-----------------\n");
+    int choice;
+    int amount;
+    int balance=100000;
+    int add;
+    while(1){
+        printf("CHOICE 1:WITHDRAW FROM SAVINGS\n");
+        printf("CHOICE 2:CUREENT SAVINGS\n");
+        printf("CHOICE 3:ADD MONEY\n");
+        printf("CHOICE 4:EXIT\n");
+        printf("enter choice:\n");
+        scanf("%d",&choice);
+        if(choice==1){
+            printf("enter withdrawl amount:\n");
+            scanf("%d",&amount);
+            if(amount>balance){
+                printf("Insufficient balance\n");
+            }else if(amount<=balance){
+                balance=balance-amount;
+                printf("Rupees %d is withdrawn\n",amount);
+        }
+        }
+        
+        else if(choice==2){
+            printf("SAVINGS IS:Rupees %d\n",balance);
+        }else if(choice==3){
+            printf("enter the money to be added\n");
+            scanf("%d",&add);
+           balance=add+balance;
+           printf("%d is updated savings\n",balance);
+        }else{
+            printf("THANKS FOR VISITING SBI!!\n");
+            break;
+        }
+            
+        }
+    return 0;
+}
